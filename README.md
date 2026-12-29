@@ -15,8 +15,6 @@
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-nifontovoleg-181717?style=flat-square&labelColor=555555&logo=github&logoColor=white)](https://github.com/nifontovoleg)
-[![Telegram](https://img.shields.io/badge/Telegram-@olegugfv__reg59-26A5E4?style=flat-square&labelColor=555555&logo=telegram&logoColor=white)](https://t.me/olegugfv_reg59)
-[![Email](https://img.shields.io/badge/Email-o.nifontov%40yandex.ru-CF3E2E?style=flat-square&labelColor=555555&logo=gmail&logoColor=white)](mailto:o.nifontov@yandex.ru)
 
 </div>
 
@@ -60,8 +58,6 @@ Python is the foundation. Backend is the core. Bots and AI are how the process r
 - AI assistants and RAG
 - Telegram and VK bots
 - Google Sheets / Drive / Calendar automation
-- Application intake (nifontov.tech)
-
 
 <div align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
@@ -127,8 +123,6 @@ Telegram AI assistant for a barbershop: dialogue over a service knowledge base, 
 VK community assistant: GPT chat, 4-step consultation booking, FAQ and quiz on vkbottle.
 
 **Stack:** Python · vkbottle · OpenAI-compatible API · JSON storage
-
-### Application form — [nifontov.tech](https://www.nifontov.tech/)
 
 Lead intake: React form, FastAPI, PostgreSQL. Qualifies the brief. Not a portfolio gallery.
 
@@ -243,12 +237,8 @@ Lead intake: React form, FastAPI, PostgreSQL. Qualifies the brief. Not a portfol
 
 ## Contact
 | Channel | Details |
-| :--- | :--- |
-| **LinkedIn** | [linkedin.com/in/oleg-nifontov13](https://linkedin.com/in/oleg-nifontov13) |
 | **Kwork** | [kwork.ru/user/onifontov0](https://kwork.ru/user/onifontov0) |
 | **GitHub** | [github.com/nifontovoleg](https://github.com/nifontovoleg) |
-| **Email** | [o.nifontov@yandex.ru](mailto:o.nifontov@yandex.ru) |
-| **Telegram** | [@olegugfv_reg59](https://t.me/olegugfv_reg59) |
 
 
 <div align="center">
